@@ -12,7 +12,7 @@ Topic - Neural network creation and training
 Duration - 2 weeks  
 Scrum Master - Brandon Davis  
 
-### Sprint 1
+### Sprint 3
 Topic - Validation and visualization  
 Duration - 2 weeks  
 Scrum Master - Austin Bryant  
