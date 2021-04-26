@@ -1,0 +1,5 @@
+- Initialized Github repository
+- Setup kanban board
+- Created issues
+- Created wiki
+- Selected scrum masters and sprint scope
