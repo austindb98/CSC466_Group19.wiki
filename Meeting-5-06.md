@@ -1,0 +1,1 @@
+Performed correlation analyses between variables, normalization/standardization, deligated separate tasks throughout week
