@@ -1,3 +1,3 @@
 * data visualizations (scatterplots, correlation heatmaps and box plots)
-* ordinary linear regression model did terribly
+* multiple linear regression model 
 * trained MLP regressor that performed much better.
